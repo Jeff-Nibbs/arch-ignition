@@ -1,0 +1,14 @@
+eww
+bdf-unifont
+maplemono-ttf
+plymouth-theme-colorful-loop-git
+plymouth-theme-dark-planet-git
+themix-export-spotify-git
+themix-gui-git
+themix-icons-gnome-colors-git
+themix-icons-papirus-git
+themix-icons-suru-plus-aspromauros-git
+themix-icons-suru-plus-git
+themix-import-images-git
+themix-plugin-base16-git
+themix-theme-oomox-git

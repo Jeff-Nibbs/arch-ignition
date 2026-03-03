@@ -1,0 +1,1 @@
+Have you ever thought "Did I install that thing that is not important but I want because I am a super cool person and I need it to look cool in front of my friends?" Did you forget pacman -Qeq or -Qmq. Well look what I got...something to do the work for you. No more worring you forgot to install cmatrix its there. You are welcome. 
